@@ -19,3 +19,10 @@ class TestTodoList(unittest.TestCase):
         todo.add("Read")
         todo.delete("Buy milk")
         self.assertEqual(todo.view(), ["Read"])
+
+    def test_empty_task(self):
+        todo = TodoList()
+        for title in ("", "   "):
+            with self.assertRaises(ValueError):
+                todo.add(title)
+        self.assertEqual(todo.tasks, [])
