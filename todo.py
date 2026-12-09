@@ -11,4 +11,4 @@ class TodoList:
     def delete(self, task_title):
         self.tasks.remove(task_title)
 
-# Task list feature: main version
+# Task list feature: merged documentation
